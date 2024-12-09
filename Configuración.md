@@ -14,6 +14,7 @@ Contraseña del usuario de la base de datos
 db.password=
 
 > db.user: Nombre de usuario de la base de datos (root).
+<br>
 > db.password: Contraseña del usuario de la base de datos (vacía en este caso).
 
 # Configuración de los requerimientos
